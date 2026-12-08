@@ -33,24 +33,20 @@ I like turning messy problems into clean tools people actually use.
 ## 🛠 Featured work
 
 <p align="center">
-  <a href="https://github.com/HIRA04IRSHAD/ShoppingPro"><img src="assets/cards/shopai.svg?v=2" width="49%" alt="ShopAI"></a>&nbsp;
+  <a href="https://hira04irshad.github.io/ShoppingPro/"><img src="assets/cards/shopai.svg?v=2" width="49%" alt="ShopAI"></a>&nbsp;
   <a href="https://github.com/HIRA04IRSHAD/smartsearch-pdf"><img src="assets/cards/smartsearch.svg?v=2" width="49%" alt="SmartSearch PDF"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/HIRA04IRSHAD/studyduel"><img src="assets/cards/studyduel.svg?v=2" width="49%" alt="StudyDuel"></a>&nbsp;
-  <a href="https://github.com/HIRA04IRSHAD/gate-dsa-tracker"><img src="assets/cards/gate-tracker.svg?v=2" width="49%" alt="GATE + DSA Tracker"></a>
+  <a href="https://studyduel-f6702.web.app"><img src="assets/cards/studyduel.svg?v=2" width="49%" alt="StudyDuel"></a>&nbsp;
+  <a href="https://hira04irshad.github.io/gate-dsa-tracker/"><img src="assets/cards/gate-tracker.svg?v=2" width="49%" alt="GATE + DSA Tracker"></a>
 </p>
 <p align="center">
   <a href="https://github.com/HIRA04IRSHAD/vehicle-parking-app"><img src="assets/cards/parking.svg?v=2" width="49%" alt="Galaxy Parking"></a>&nbsp;
-  <a href="https://github.com/HIRA04IRSHAD/interactive-canvas-app"><img src="assets/cards/canvas.svg?v=2" width="49%" alt="Drawing Canvas"></a>
+  <a href="https://hira04irshad.github.io/interactive-canvas-app/"><img src="assets/cards/canvas.svg?v=2" width="49%" alt="Drawing Canvas"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/HIRA04IRSHAD/amp-gen-material-passport"><img src="assets/cards/ampgen.svg?v=2" width="49%" alt="AMP-GEN Passport"></a>&nbsp;
-  <a href="https://github.com/HIRA04IRSHAD/nayan"><img src="assets/cards/nayan.svg?v=2" width="49%" alt="Nayan v2"></a>
-</p>
-
-<p align="center">
-  <a href="https://amp-gen-material-passport.streamlit.app/">🔗 AMP-GEN Live Demo</a>
+  <a href="https://github.com/HIRA04IRSHAD/student-dropout-marks-prediction-model"><img src="assets/cards/dropout.svg?v=2" width="49%" alt="Dropout Predictor"></a>&nbsp;
+  <a href="https://github.com/HIRA04IRSHAD/solar-forecasting-india"><img src="assets/cards/solar.svg?v=2" width="49%" alt="Solar Forecast India"></a>
 </p>
 
 > Also contributing to the [**Saranda House website**](https://saranda.iitmbs.org) (Next.js + Sanity CMS) as part of the IIT Madras BS WebOps team.
