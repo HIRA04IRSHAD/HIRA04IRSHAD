@@ -21,7 +21,7 @@
 
 ---
 
-## About me
+### `About me`
 
 Full-stack developer and data science student who ships AI-powered products. Currently interning at **IIT Roorkee** (Google Centre for Climate Technology), building the **GMAP** platform. Dual degree — B.Tech CSE at MJPRU and BS Data Science at IIT Madras.
 
@@ -29,43 +29,107 @@ I like turning messy problems into clean tools people actually use.
 
 ---
 
-## Right now
+### `Right now`
 
-- Building AI/ML pipelines and a full-stack platform at **IIT Roorkee**
-- Maintaining the **Saranda House** website for IIT Madras BS (WebOps team)
-- Exploring RAG pipelines, LLM-based document extraction, and Explainable AI
-- Preparing for placements and wrapping up dual degree coursework
+- 🏗️ Building AI/ML pipelines and a full-stack platform at **IIT Roorkee**
+- 🌐 Maintaining the **Saranda House** website for IIT Madras BS (WebOps team)
+- 🧠 Exploring RAG pipelines, LLM-based document extraction, and Explainable AI
+- 📚 Preparing for placements and wrapping up dual degree coursework
 
 ---
 
-## Featured work
+### `Featured work`
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/HIRA04IRSHAD/ShoppingPro"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HIRA04IRSHAD&repo=ShoppingPro&theme=react&border_color=8B5CF6&bg_color=0d1117&title_color=A78BFA&icon_color=8B5CF6&text_color=9CA3AF&description_lines_count=2" width="49%" alt="ShopAI"></a>&nbsp;
-<a href="https://github.com/HIRA04IRSHAD/smartsearch-pdf"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HIRA04IRSHAD&repo=smartsearch-pdf&theme=react&border_color=EC4899&bg_color=0d1117&title_color=F9A8D4&icon_color=EC4899&text_color=9CA3AF&description_lines_count=2" width="49%" alt="SmartSearch PDF"></a>
+<a href="https://github.com/HIRA04IRSHAD/ShoppingPro"><img src="https://img.shields.io/badge/🛍️_ShopAI-8B5CF6?style=for-the-badge&logoColor=white" alt="ShopAI"></a>
 
-<a href="https://github.com/HIRA04IRSHAD/studyduel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HIRA04IRSHAD&repo=studyduel&theme=react&border_color=F97316&bg_color=0d1117&title_color=FDBA74&icon_color=F97316&text_color=9CA3AF&description_lines_count=2" width="49%" alt="StudyDuel"></a>&nbsp;
-<a href="https://github.com/HIRA04IRSHAD/gate-dsa-tracker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HIRA04IRSHAD&repo=gate-dsa-tracker&theme=react&border_color=06B6D4&bg_color=0d1117&title_color=67E8F9&icon_color=06B6D4&text_color=9CA3AF&description_lines_count=2" width="49%" alt="GATE DSA Tracker"></a>
+Natural-language product search that understands *"best gaming laptop under 80k"* and ranks results with a custom deal-score engine. Same Python code runs in Flask and in the browser via Pyodide.
 
-<a href="https://github.com/HIRA04IRSHAD/vehicle-parking-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HIRA04IRSHAD&repo=vehicle-parking-app&theme=react&border_color=10B981&bg_color=0d1117&title_color=6EE7B7&icon_color=10B981&text_color=9CA3AF&description_lines_count=2" width="49%" alt="Vehicle Parking App"></a>&nbsp;
-<a href="https://github.com/HIRA04IRSHAD/interactive-canvas-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HIRA04IRSHAD&repo=interactive-canvas-app&theme=react&border_color=EAB308&bg_color=0d1117&title_color=FDE68A&icon_color=EAB308&text_color=9CA3AF&description_lines_count=2" width="49%" alt="Interactive Canvas App"></a>
+<img src="https://img.shields.io/badge/Python-8B5CF6?style=flat-square" alt="Python"> <img src="https://img.shields.io/badge/Flask-8B5CF6?style=flat-square" alt="Flask"> <img src="https://img.shields.io/badge/NLP-8B5CF6?style=flat-square" alt="NLP"> <img src="https://img.shields.io/badge/Pyodide-8B5CF6?style=flat-square" alt="Pyodide">
 
-</div>
+<a href="https://hira04irshad.github.io/ShoppingPro/"><img src="https://img.shields.io/badge/▶_Live_Demo-8B5CF6?style=flat-square&logoColor=white" alt="Live"></a> <a href="https://github.com/HIRA04IRSHAD/ShoppingPro"><img src="https://img.shields.io/badge/Source-24292e?style=flat-square&logo=github" alt="Code"></a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/HIRA04IRSHAD/smartsearch-pdf"><img src="https://img.shields.io/badge/📄_SmartSearch_PDF-EC4899?style=for-the-badge&logoColor=white" alt="SmartSearch PDF"></a>
+
+Search any word in a PDF and see the page, chapter and surrounding context. One-click Gemini explanations tell you what the word means in that specific passage.
+
+<img src="https://img.shields.io/badge/Flask-EC4899?style=flat-square" alt="Flask"> <img src="https://img.shields.io/badge/React-EC4899?style=flat-square" alt="React"> <img src="https://img.shields.io/badge/PyMuPDF-EC4899?style=flat-square" alt="PyMuPDF"> <img src="https://img.shields.io/badge/Gemini_API-EC4899?style=flat-square" alt="Gemini">
+
+<a href="https://github.com/HIRA04IRSHAD/smartsearch-pdf"><img src="https://img.shields.io/badge/Source-24292e?style=flat-square&logo=github" alt="Code"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/HIRA04IRSHAD/studyduel"><img src="https://img.shields.io/badge/⚔️_StudyDuel-F97316?style=for-the-badge&logoColor=white" alt="StudyDuel"></a>
+
+Two-player study tracker for GATE and DSA prep. Daily tasks, streaks, head-to-head battles, and a shared resource library — all synced in real time via Firebase.
+
+<img src="https://img.shields.io/badge/React-F97316?style=flat-square" alt="React"> <img src="https://img.shields.io/badge/Firebase-F97316?style=flat-square" alt="Firebase"> <img src="https://img.shields.io/badge/Realtime_DB-F97316?style=flat-square" alt="Realtime DB"> <img src="https://img.shields.io/badge/Vite-F97316?style=flat-square" alt="Vite">
+
+<a href="https://studyduel-f6702.web.app"><img src="https://img.shields.io/badge/▶_Live_App-F97316?style=flat-square&logoColor=white" alt="Live"></a> <a href="https://github.com/HIRA04IRSHAD/studyduel"><img src="https://img.shields.io/badge/Source-24292e?style=flat-square&logo=github" alt="Code"></a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/HIRA04IRSHAD/gate-dsa-tracker"><img src="https://img.shields.io/badge/🔥_GATE_+_DSA_Tracker-06B6D4?style=for-the-badge&logoColor=white" alt="GATE DSA Tracker"></a>
+
+Offline study dashboard for GATE CS/IT and placements. Streaks, heatmap, day-by-day plan, mock tests, and a 250+ problem DSA sheet — all stored locally.
+
+<img src="https://img.shields.io/badge/JavaScript-06B6D4?style=flat-square" alt="JS"> <img src="https://img.shields.io/badge/HTML-06B6D4?style=flat-square" alt="HTML"> <img src="https://img.shields.io/badge/localStorage-06B6D4?style=flat-square" alt="localStorage">
+
+<a href="https://hira04irshad.github.io/gate-dsa-tracker/"><img src="https://img.shields.io/badge/▶_Live_Demo-06B6D4?style=flat-square&logoColor=white" alt="Live"></a> <a href="https://github.com/HIRA04IRSHAD/gate-dsa-tracker"><img src="https://img.shields.io/badge/Source-24292e?style=flat-square&logo=github" alt="Code"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/HIRA04IRSHAD/vehicle-parking-app"><img src="https://img.shields.io/badge/🚗_Galaxy_Parking-10B981?style=for-the-badge&logoColor=white" alt="Galaxy Parking"></a>
+
+Parking lot management with admin and user roles, hourly billing and revenue charts. IIT Madras MAD-1 project with CSRF protection and role-based access.
+
+<img src="https://img.shields.io/badge/Flask-10B981?style=flat-square" alt="Flask"> <img src="https://img.shields.io/badge/SQLAlchemy-10B981?style=flat-square" alt="SQLAlchemy"> <img src="https://img.shields.io/badge/Matplotlib-10B981?style=flat-square" alt="Matplotlib">
+
+<a href="https://github.com/HIRA04IRSHAD/vehicle-parking-app"><img src="https://img.shields.io/badge/Source-24292e?style=flat-square&logo=github" alt="Code"></a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/HIRA04IRSHAD/interactive-canvas-app"><img src="https://img.shields.io/badge/🎨_Drawing_Canvas-EAB308?style=for-the-badge&logoColor=white" alt="Drawing Canvas"></a>
+
+Browser drawing app on the HTML5 Canvas API. Brush, eraser, shapes with fill toggle, colour picker and image export.
+
+<img src="https://img.shields.io/badge/JavaScript-EAB308?style=flat-square" alt="JS"> <img src="https://img.shields.io/badge/Canvas_API-EAB308?style=flat-square" alt="Canvas"> <img src="https://img.shields.io/badge/CSS-EAB308?style=flat-square" alt="CSS">
+
+<a href="https://hira04irshad.github.io/interactive-canvas-app/"><img src="https://img.shields.io/badge/▶_Live_Demo-EAB308?style=flat-square&logoColor=white" alt="Live"></a> <a href="https://github.com/HIRA04IRSHAD/interactive-canvas-app"><img src="https://img.shields.io/badge/Source-24292e?style=flat-square&logo=github" alt="Code"></a>
+
+</td>
+</tr>
+</table>
 
 > Also contributing to the [**Saranda House website**](https://saranda.iitmbs.org) (Next.js + Sanity CMS) as part of the IIT Madras BS WebOps team.
 
 ---
 
-## Highlights
+### `Highlights`
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/GATE_CS_2026-Qualified_in_3rd_Year-8B5CF6?style=for-the-badge" alt="GATE">
-<img src="https://img.shields.io/badge/GCI_World_2026-University_of_Tokyo-EC4899?style=for-the-badge" alt="GCI">
-<img src="https://img.shields.io/badge/IIT_Roorkee-AI/ML_&_Full--Stack_Intern-F97316?style=for-the-badge" alt="IIT Roorkee">
-<img src="https://img.shields.io/badge/Google_Cloud-Silver_League-06B6D4?style=for-the-badge" alt="Google Cloud">
-<img src="https://img.shields.io/badge/Dual_Degree-B.Tech_CSE_+_BS_Data_Science-10B981?style=for-the-badge" alt="Dual Degree">
+<img src="https://img.shields.io/badge/🎯_GATE_CS_2026-Qualified_in_3rd_Year-8B5CF6?style=for-the-badge" alt="GATE">
+<img src="https://img.shields.io/badge/🌏_GCI_World_2026-University_of_Tokyo-EC4899?style=for-the-badge" alt="GCI">
+
+<img src="https://img.shields.io/badge/🏗️_IIT_Roorkee-AI/ML_&_Full--Stack_Intern-F97316?style=for-the-badge" alt="IIT Roorkee">
+<img src="https://img.shields.io/badge/☁️_Google_Cloud-Silver_League-06B6D4?style=for-the-badge" alt="Google Cloud">
+
+<img src="https://img.shields.io/badge/🎓_Dual_Degree-B.Tech_CSE_+_BS_Data_Science-10B981?style=for-the-badge" alt="Dual Degree">
 
 </div>
 
@@ -83,7 +147,7 @@ I like turning messy problems into clean tools people actually use.
 
 ---
 
-## Tech I work with
+### `Tech I work with`
 
 <div align="center">
 
@@ -110,7 +174,7 @@ I like turning messy problems into clean tools people actually use.
 
 ---
 
-## Certifications
+### `Certifications`
 
 <div align="center">
 
@@ -125,28 +189,19 @@ I like turning messy problems into clean tools people actually use.
 
 ---
 
-## GitHub
+### `GitHub`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=HIRA04IRSHAD&show_icons=true&hide_border=true&count_private=true&hide_rank=true&bg_color=0d1117&title_color=A78BFA&icon_color=EC4899&text_color=9CA3AF&border_color=30363d" alt="GitHub stats" height="170">
-<img src="https://streak-stats.demolab.com?user=HIRA04IRSHAD&hide_border=true&background=0D1117&ring=A78BFA&fire=EC4899&currStreakLabel=A78BFA&sideLabels=9CA3AF&currStreakNum=C4B5FD&sideNums=C4B5FD&dates=6B7280" alt="GitHub streak" height="170">
+<img src="https://streak-stats.demolab.com?user=HIRA04IRSHAD&hide_border=true&background=0D1117&ring=A78BFA&fire=EC4899&currStreakLabel=A78BFA&sideLabels=9CA3AF&currStreakNum=C4B5FD&sideNums=C4B5FD&dates=6B7280" alt="GitHub streak" width="60%">
 
 <br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HIRA04IRSHAD&hide_border=true&bg_color=0d1117&color=A78BFA&line=EC4899&point=F97316&area=true&area_color=8B5CF620" alt="Contribution graph" width="95%">
-
-<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HIRA04IRSHAD/HIRA04IRSHAD/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HIRA04IRSHAD/HIRA04IRSHAD/output/github-snake.svg">
   <img alt="Snake animation" src="https://raw.githubusercontent.com/HIRA04IRSHAD/HIRA04IRSHAD/output/github-snake.svg" width="100%">
 </picture>
-
-<br>
-
-<img src="https://github-profile-trophy.vercel.app/?username=HIRA04IRSHAD&theme=onestar&no-frame=true&column=6&margin-w=12" alt="Trophies">
 
 </div>
 
