@@ -1,19 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="80" viewBox="0 0 900 80">
   <defs>
     <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8B5CF6"/>
-      <stop offset="25%" stop-color="#EC4899"/>
-      <stop offset="50%" stop-color="#F97316"/>
-      <stop offset="75%" stop-color="#06B6D4"/>
-      <stop offset="100%" stop-color="#10B981"/>
+      <stop offset="0%" stop-color="#D4A574"/>
+      <stop offset="25%" stop-color="#C17F59"/>
+      <stop offset="50%" stop-color="#D4A0A0"/>
+      <stop offset="75%" stop-color="#9CAF88"/>
+      <stop offset="100%" stop-color="#B8A088"/>
     </linearGradient>
   </defs>
 
-  <rect width="900" height="80" fill="#0d1117"/>
-
-  <!-- gradient bar -->
+  <rect width="900" height="80" fill="#1C1917"/>
   <rect x="0" y="0" width="900" height="3" fill="url(#accent)"/>
-
-  <!-- text -->
-  <text x="450" y="48" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#6B7280" letter-spacing="2">BUILT WITH CURIOSITY AND COFFEE</text>
+  <text x="450" y="48" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#5C5047" letter-spacing="2">BUILT WITH CURIOSITY AND COFFEE</text>
 </svg>

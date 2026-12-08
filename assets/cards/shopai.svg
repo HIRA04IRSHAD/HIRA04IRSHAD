@@ -1,48 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#161b22"/>
+      <stop offset="0%" stop-color="#1C1917"/>
+      <stop offset="100%" stop-color="#231F1B"/>
     </linearGradient>
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="6" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="borderGlow">
-      <feGaussianBlur stdDeviation="4"/>
-    </filter>
+    <filter id="borderGlow"><feGaussianBlur stdDeviation="4"/></filter>
   </defs>
 
-  <!-- card background -->
-  <rect x="1" y="1" width="438" height="218" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1"/>
+  <rect x="1" y="1" width="438" height="218" rx="12" fill="url(#bg)" stroke="#3D3530" stroke-width="1"/>
 
-  <!-- colored left border with glow -->
-  <rect x="0" y="12" width="4" height="196" rx="2" fill="#8B5CF6" filter="url(#borderGlow)" opacity="0.5"/>
-  <rect x="0" y="12" width="4" height="196" rx="2" fill="#8B5CF6"/>
+  <rect x="0" y="12" width="4" height="196" rx="2" fill="#D4A574" filter="url(#borderGlow)" opacity="0.5"/>
+  <rect x="0" y="12" width="4" height="196" rx="2" fill="#D4A574"/>
 
-  <!-- project title -->
-  <text x="28" y="42" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" fill="#C4B5FD">ShopAI</text>
+  <text x="28" y="42" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" fill="#E8C9A0">ShopAI</text>
 
-  <!-- description -->
-  <text x="28" y="72" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#9CA3AF">Natural-language product search that</text>
-  <text x="28" y="90" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#9CA3AF">understands "best laptop under 80k" and</text>
-  <text x="28" y="108" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#9CA3AF">ranks results with a deal-score engine.</text>
+  <text x="28" y="72" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#B8A898">Natural-language product search that</text>
+  <text x="28" y="90" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#B8A898">understands "best laptop under 80k" and</text>
+  <text x="28" y="108" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#B8A898">ranks results with a deal-score engine.</text>
 
-  <!-- tech stack pills -->
-  <rect x="28" y="130" width="58" height="22" rx="4" fill="#8B5CF6" opacity="0.15"/>
-  <text x="57" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#C4B5FD">Python</text>
+  <rect x="28" y="130" width="58" height="22" rx="4" fill="#D4A574" opacity="0.15"/>
+  <text x="57" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#E8C9A0">Python</text>
 
-  <rect x="94" y="130" width="48" height="22" rx="4" fill="#8B5CF6" opacity="0.15"/>
-  <text x="118" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#C4B5FD">Flask</text>
+  <rect x="94" y="130" width="48" height="22" rx="4" fill="#D4A574" opacity="0.15"/>
+  <text x="118" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#E8C9A0">Flask</text>
 
-  <rect x="150" y="130" width="42" height="22" rx="4" fill="#8B5CF6" opacity="0.15"/>
-  <text x="171" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#C4B5FD">NLP</text>
+  <rect x="150" y="130" width="42" height="22" rx="4" fill="#D4A574" opacity="0.15"/>
+  <text x="171" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#E8C9A0">NLP</text>
 
-  <rect x="200" y="130" width="62" height="22" rx="4" fill="#8B5CF6" opacity="0.15"/>
-  <text x="231" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#C4B5FD">Pyodide</text>
+  <rect x="200" y="130" width="62" height="22" rx="4" fill="#D4A574" opacity="0.15"/>
+  <text x="231" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#E8C9A0">Pyodide</text>
 
-  <!-- links -->
-  <text x="28" y="185" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" fill="#8B5CF6">▶ Live Demo</text>
-  <text x="120" y="185" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" fill="#6B7280">·</text>
-  <text x="135" y="185" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" fill="#9CA3AF">Source</text>
+  <text x="28" y="185" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" fill="#D4A574">▶ Live Demo</text>
+  <text x="120" y="185" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" fill="#5C5047">·</text>
+  <text x="135" y="185" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" fill="#B8A898">Source</text>
 </svg>

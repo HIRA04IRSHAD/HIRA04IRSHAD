@@ -1,30 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#161b22"/>
+      <stop offset="0%" stop-color="#1C1917"/>
+      <stop offset="100%" stop-color="#231F1B"/>
     </linearGradient>
     <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8B5CF6"/>
-      <stop offset="25%" stop-color="#EC4899"/>
-      <stop offset="50%" stop-color="#F97316"/>
-      <stop offset="75%" stop-color="#06B6D4"/>
-      <stop offset="100%" stop-color="#10B981"/>
+      <stop offset="0%" stop-color="#D4A574"/>
+      <stop offset="25%" stop-color="#C17F59"/>
+      <stop offset="50%" stop-color="#D4A0A0"/>
+      <stop offset="75%" stop-color="#9CAF88"/>
+      <stop offset="100%" stop-color="#B8A088"/>
     </linearGradient>
     <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C4B5FD"/>
-      <stop offset="50%" stop-color="#F9A8D4"/>
-      <stop offset="100%" stop-color="#67E8F9"/>
+      <stop offset="0%" stop-color="#F5E6D3"/>
+      <stop offset="50%" stop-color="#E8C9A0"/>
+      <stop offset="100%" stop-color="#D4A574"/>
     </linearGradient>
     <filter id="glow">
       <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <filter id="softGlow">
-      <feGaussianBlur stdDeviation="8" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -34,31 +27,24 @@
 
   <rect width="900" height="220" fill="url(#bg)" rx="0"/>
 
-  <!-- gradient line at top -->
   <rect x="0" y="0" width="900" height="3" fill="url(#accent)"/>
 
-  <!-- decorative circles -->
-  <circle cx="80" cy="110" r="120" fill="#8B5CF6" opacity="0.04"/>
-  <circle cx="820" cy="110" r="120" fill="#06B6D4" opacity="0.04"/>
-  <circle cx="450" cy="180" r="200" fill="#EC4899" opacity="0.02"/>
+  <circle cx="80" cy="110" r="120" fill="#D4A574" opacity="0.04"/>
+  <circle cx="820" cy="110" r="120" fill="#9CAF88" opacity="0.04"/>
+  <circle cx="450" cy="180" r="200" fill="#C17F59" opacity="0.02"/>
 
-  <!-- small floating dots -->
-  <circle cx="120" cy="45" r="2" fill="#8B5CF6" opacity="0.5"/>
-  <circle cx="200" cy="170" r="1.5" fill="#EC4899" opacity="0.4"/>
-  <circle cx="680" cy="35" r="2.5" fill="#06B6D4" opacity="0.5"/>
-  <circle cx="750" cy="175" r="1.5" fill="#10B981" opacity="0.4"/>
-  <circle cx="380" cy="30" r="1.5" fill="#F97316" opacity="0.3"/>
-  <circle cx="550" cy="190" r="2" fill="#8B5CF6" opacity="0.3"/>
+  <circle cx="120" cy="45" r="2" fill="#D4A574" opacity="0.4"/>
+  <circle cx="200" cy="170" r="1.5" fill="#C17F59" opacity="0.3"/>
+  <circle cx="680" cy="35" r="2.5" fill="#9CAF88" opacity="0.4"/>
+  <circle cx="750" cy="175" r="1.5" fill="#D4A0A0" opacity="0.3"/>
+  <circle cx="380" cy="30" r="1.5" fill="#B8A088" opacity="0.3"/>
+  <circle cx="550" cy="190" r="2" fill="#D4A574" opacity="0.25"/>
 
-  <!-- Name -->
   <text x="450" y="95" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="52" font-weight="700" fill="url(#nameGrad)" filter="url(#glow)">Hira Irshad</text>
 
-  <!-- Tagline -->
-  <text x="450" y="140" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" fill="#9CA3AF" letter-spacing="3">FULL-STACK DEVELOPER  ·  ML EXPLORER  ·  DATA SCIENCE</text>
+  <text x="450" y="140" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" fill="#B8A898" letter-spacing="3">FULL-STACK DEVELOPER  ·  ML EXPLORER  ·  DATA SCIENCE</text>
 
-  <!-- Bottom gradient line -->
-  <rect x="250" y="170" width="400" height="1.5" fill="url(#accent)" rx="1" opacity="0.6"/>
+  <rect x="250" y="170" width="400" height="1.5" fill="url(#accent)" rx="1" opacity="0.5"/>
 
-  <!-- gradient line at bottom -->
   <rect x="0" y="217" width="900" height="3" fill="url(#accent)"/>
 </svg>
