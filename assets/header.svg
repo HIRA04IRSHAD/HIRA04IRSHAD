@@ -1,50 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1C1917"/>
-      <stop offset="100%" stop-color="#231F1B"/>
+    <style>
+      @keyframes trace{0%{stroke-dashoffset:1800}100%{stroke-dashoffset:0}}
+      @keyframes scan{0%{transform:translateY(-30px)}100%{transform:translateY(230px)}}
+      @keyframes float1{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+      @keyframes float2{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+      @keyframes float3{0%,100%{transform:translate(0,0)}33%{transform:translate(5px,-7px)}66%{transform:translate(-4px,3px)}}
+      @keyframes pulse{0%,100%{opacity:.3}50%{opacity:.9}}
+      @keyframes drift1{0%{transform:translate(0,0)}33%{transform:translate(15px,-12px)}66%{transform:translate(-10px,8px)}100%{transform:translate(0,0)}}
+      @keyframes drift2{0%{transform:translate(0,0)}33%{transform:translate(-12px,10px)}66%{transform:translate(8px,-6px)}100%{transform:translate(0,0)}}
+      @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+      @keyframes statusPulse{0%,80%{opacity:1}90%{opacity:.3}100%{opacity:1}}
+    </style>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#D8DEF0" stroke-width="0.5"/>
+    </pattern>
+    <linearGradient id="neon1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="50%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#D4A574"/>
-      <stop offset="25%" stop-color="#C17F59"/>
-      <stop offset="50%" stop-color="#D4A0A0"/>
-      <stop offset="75%" stop-color="#9CAF88"/>
-      <stop offset="100%" stop-color="#B8A088"/>
+    <linearGradient id="neon2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#6366F1"/>
     </linearGradient>
-    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F5E6D3"/>
-      <stop offset="50%" stop-color="#E8C9A0"/>
-      <stop offset="100%" stop-color="#D4A574"/>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(99,102,241,0)"/>
+      <stop offset="50%" stop-color="rgba(99,102,241,0.12)"/>
+      <stop offset="100%" stop-color="rgba(99,102,241,0)"/>
     </linearGradient>
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
+    <radialGradient id="blob1g" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(99,102,241,0.1)"/><stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <radialGradient id="blob2g" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(236,72,153,0.07)"/><stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <radialGradient id="blob3g" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(16,185,129,0.06)"/><stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="typeClip">
+      <rect x="210" y="96" height="20" width="0">
+        <animate attributeName="width" values="0;480;480;0;0" keyTimes="0;0.4;0.5;0.9;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
   </defs>
 
-  <rect width="900" height="220" fill="url(#bg)" rx="0"/>
+  <rect width="900" height="200" fill="#F5F7FF"/>
+  <rect width="900" height="200" fill="url(#grid)"/>
 
-  <rect x="0" y="0" width="900" height="3" fill="url(#accent)"/>
+  <rect x="0" y="0" width="900" height="30" fill="url(#scanGrad)" style="animation:scan 4s linear infinite"/>
 
-  <circle cx="80" cy="110" r="120" fill="#D4A574" opacity="0.04"/>
-  <circle cx="820" cy="110" r="120" fill="#9CAF88" opacity="0.04"/>
-  <circle cx="450" cy="180" r="200" fill="#C17F59" opacity="0.02"/>
+  <ellipse cx="120" cy="55" rx="65" ry="55" fill="url(#blob1g)" style="animation:drift1 14s ease-in-out infinite"/>
+  <ellipse cx="780" cy="150" rx="55" ry="45" fill="url(#blob2g)" style="animation:drift2 12s ease-in-out infinite"/>
+  <ellipse cx="520" cy="35" rx="40" ry="35" fill="url(#blob3g)" style="animation:drift1 10s ease-in-out infinite"/>
 
-  <circle cx="120" cy="45" r="2" fill="#D4A574" opacity="0.4"/>
-  <circle cx="200" cy="170" r="1.5" fill="#C17F59" opacity="0.3"/>
-  <circle cx="680" cy="35" r="2.5" fill="#9CAF88" opacity="0.4"/>
-  <circle cx="750" cy="175" r="1.5" fill="#D4A0A0" opacity="0.3"/>
-  <circle cx="380" cy="30" r="1.5" fill="#B8A088" opacity="0.3"/>
-  <circle cx="550" cy="190" r="2" fill="#D4A574" opacity="0.25"/>
+  <path d="M0,165 Q225,120 450,145 T900,110" fill="none" stroke="url(#neon1)" stroke-width="1.5" stroke-dasharray="1800" filter="url(#glow)" style="animation:trace 4s ease forwards"/>
+  <path d="M0,45 Q260,80 520,55 T900,115" fill="none" stroke="url(#neon2)" stroke-width="1" opacity="0.5" stroke-dasharray="1800" style="animation:trace 5s ease 0.8s forwards"/>
+  <path d="M900,30 Q660,65 400,42 T0,78" fill="none" stroke="#EC4899" stroke-width="0.6" opacity="0.3" stroke-dasharray="1800" style="animation:trace 6s ease 1.5s forwards"/>
 
-  <text x="450" y="95" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="52" font-weight="700" fill="url(#nameGrad)" filter="url(#glow)">Hira Irshad</text>
+  <circle cx="100" cy="60" r="3" fill="#6366F1" style="animation:float1 3s ease-in-out infinite"/>
+  <circle cx="260" cy="40" r="1.5" fill="#818CF8" style="animation:float2 2.5s ease-in-out infinite"/>
+  <circle cx="410" cy="140" r="2" fill="#EC4899" style="animation:float3 4s ease-in-out infinite"/>
+  <circle cx="560" cy="45" r="2.5" fill="#F59E0B" style="animation:float1 3.5s ease-in-out infinite"/>
+  <circle cx="700" cy="120" r="1.5" fill="#10B981" style="animation:pulse 2s ease-in-out infinite"/>
+  <circle cx="800" cy="55" r="2" fill="#A78BFA" style="animation:float2 3s ease-in-out infinite"/>
+  <circle cx="200" cy="145" r="1" fill="#F472B6" style="animation:float3 5s ease-in-out infinite"/>
+  <circle cx="640" cy="155" r="1.5" fill="#34D399" style="animation:float1 4s ease-in-out infinite"/>
+  <circle cx="860" cy="95" r="1" fill="#FBBF24" style="animation:pulse 1.5s ease-in-out infinite"/>
 
-  <text x="450" y="140" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" fill="#B8A898" letter-spacing="3">FULL-STACK DEVELOPER  ·  ML EXPLORER  ·  DATA SCIENCE</text>
+  <g stroke="#6366F1" stroke-width="0.8" opacity="0.25">
+    <line x1="15" y1="8" x2="15" y2="22"/><line x1="8" y1="15" x2="22" y2="15"/>
+    <line x1="885" y1="8" x2="885" y2="22"/><line x1="878" y1="15" x2="892" y2="15"/>
+    <line x1="15" y1="178" x2="15" y2="192"/><line x1="8" y1="185" x2="22" y2="185"/>
+    <line x1="885" y1="178" x2="885" y2="192"/><line x1="878" y1="185" x2="892" y2="185"/>
+  </g>
 
-  <rect x="250" y="170" width="400" height="1.5" fill="url(#accent)" rx="1" opacity="0.5"/>
+  <text x="450" y="82" text-anchor="middle" font-family="'Courier New',monospace" font-size="32" font-weight="700" fill="#1E293B">Hira Irshad</text>
 
-  <rect x="0" y="217" width="900" height="3" fill="url(#accent)"/>
+  <text x="450" y="112" text-anchor="middle" font-family="'Courier New',monospace" font-size="14" fill="#6366F1" clip-path="url(#typeClip)">// full-stack developer · ML explorer · data science</text>
+  <rect x="690" y="99" width="2" height="16" fill="#6366F1" style="animation:blink 0.8s step-end infinite"/>
+
+  <text x="35" y="192" font-family="'Courier New',monospace" font-size="9" fill="#94A3B8">v2.0 | build:stable</text>
+  <text x="822" y="192" font-family="'Courier New',monospace" font-size="9" fill="#94A3B8">status:online</text>
+  <circle cx="810" cy="189" r="3" fill="#10B981" style="animation:statusPulse 2s infinite"/>
 </svg>

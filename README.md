@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://hira04irshad.github.io/hira-portfolio/"><img src="https://img.shields.io/badge/Portfolio-D4A574?style=for-the-badge&logo=googlechrome&logoColor=1C1917" alt="Portfolio"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/hira04irshad"><img src="https://img.shields.io/badge/LinkedIn-9CAF88?style=for-the-badge&logo=linkedin&logoColor=1C1917" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:irshad04hira@gmail.com"><img src="https://img.shields.io/badge/Email-D4A0A0?style=for-the-badge&logo=gmail&logoColor=1C1917" alt="Email"></a>&nbsp;
-  <a href="https://www.kaggle.com/hirairshad"><img src="https://img.shields.io/badge/Kaggle-C17F59?style=for-the-badge&logo=kaggle&logoColor=1C1917" alt="Kaggle"></a>
+  <a href="https://hira04irshad.github.io/hira-portfolio/"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/hira04irshad"><img src="https://img.shields.io/badge/LinkedIn-10B981?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:irshad04hira@gmail.com"><img src="https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>&nbsp;
+  <a href="https://www.kaggle.com/hirairshad"><img src="https://img.shields.io/badge/Kaggle-F59E0B?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/HIRA04IRSHAD"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=D4A574&center=true&vCenter=true&width=600&lines=AI%2FML+%26+Full-Stack+Intern+%40+IIT+Roorkee;GATE+CS+2026+Qualified+in+3rd+Year;Selected+for+GCI+World+2026+%E2%80%94+University+of+Tokyo;Dual+Degree%3A+B.Tech+CSE+%2B+BS+Data+Science+(IIT+Madras)" alt="Typing SVG"></a>
+  <a href="https://github.com/HIRA04IRSHAD"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=6366F1&center=true&vCenter=true&width=600&lines=AI%2FML+%26+Full-Stack+Intern+%40+IIT+Roorkee;GATE+CS+2026+Qualified+in+3rd+Year;Selected+for+GCI+World+2026+%E2%80%94+University+of+Tokyo;Dual+Degree%3A+B.Tech+CSE+%2B+BS+Data+Science+(IIT+Madras)" alt="Typing SVG"></a>
 </p>
 
 ---
@@ -74,18 +74,18 @@ I like turning messy problems into clean tools people actually use.
 ## 🧰 Tech I work with
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp,react,nextjs,html,css,tailwind,vite,nodejs,express,flask,mongodb,firebase,sqlite,mysql,git,github,vscode,gcp,docker,kubernetes,linux&perline=13&theme=dark" alt="Tech stack">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp,react,nextjs,html,css,tailwind,vite,nodejs,express,flask,mongodb,firebase,sqlite,mysql,git,github,vscode,gcp,docker,kubernetes,linux&perline=13&theme=light" alt="Tech stack">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/XGBoost-D4A574?style=flat-square&logoColor=1C1917" alt="XGBoost">
-  <img src="https://img.shields.io/badge/Scikit--learn-C17F59?style=flat-square&logoColor=1C1917" alt="Scikit-learn">
-  <img src="https://img.shields.io/badge/SHAP-9CAF88?style=flat-square&logoColor=1C1917" alt="SHAP">
-  <img src="https://img.shields.io/badge/Pandas-B8A088?style=flat-square&logoColor=1C1917" alt="Pandas">
-  <img src="https://img.shields.io/badge/NumPy-D4A0A0?style=flat-square&logoColor=1C1917" alt="NumPy">
-  <img src="https://img.shields.io/badge/RAG-C9B896?style=flat-square&logoColor=1C1917" alt="RAG">
-  <img src="https://img.shields.io/badge/Gemini_API-D4A574?style=flat-square&logoColor=1C1917" alt="Gemini API">
-  <img src="https://img.shields.io/badge/PyMuPDF-C17F59?style=flat-square&logoColor=1C1917" alt="PyMuPDF">
+  <img src="https://img.shields.io/badge/XGBoost-6366F1?style=flat-square&logoColor=white" alt="XGBoost">
+  <img src="https://img.shields.io/badge/Scikit--learn-EC4899?style=flat-square&logoColor=white" alt="Scikit-learn">
+  <img src="https://img.shields.io/badge/SHAP-10B981?style=flat-square&logoColor=white" alt="SHAP">
+  <img src="https://img.shields.io/badge/Pandas-F59E0B?style=flat-square&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/NumPy-0EA5E9?style=flat-square&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/RAG-8B5CF6?style=flat-square&logoColor=white" alt="RAG">
+  <img src="https://img.shields.io/badge/Gemini_API-EF4444?style=flat-square&logoColor=white" alt="Gemini API">
+  <img src="https://img.shields.io/badge/PyMuPDF-14B8A6?style=flat-square&logoColor=white" alt="PyMuPDF">
 </p>
 
 ---
