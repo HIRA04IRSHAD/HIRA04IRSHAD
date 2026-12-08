@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <filter id="borderGlow">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="438" height="218" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1"/>
+
+  <rect x="0" y="12" width="4" height="196" rx="2" fill="#EC4899" filter="url(#borderGlow)" opacity="0.5"/>
+  <rect x="0" y="12" width="4" height="196" rx="2" fill="#EC4899"/>
+
+  <text x="28" y="42" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" fill="#F9A8D4">SmartSearch PDF</text>
+
+  <text x="28" y="72" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#9CA3AF">Search any word in a PDF — see the page,</text>
+  <text x="28" y="90" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#9CA3AF">chapter and context. One-click Gemini</text>
+  <text x="28" y="108" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#9CA3AF">explanations for each match.</text>
+
+  <rect x="28" y="130" width="48" height="22" rx="4" fill="#EC4899" opacity="0.15"/>
+  <text x="52" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#F9A8D4">Flask</text>
+
+  <rect x="84" y="130" width="52" height="22" rx="4" fill="#EC4899" opacity="0.15"/>
+  <text x="110" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#F9A8D4">React</text>
+
+  <rect x="144" y="130" width="68" height="22" rx="4" fill="#EC4899" opacity="0.15"/>
+  <text x="178" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#F9A8D4">PyMuPDF</text>
+
+  <rect x="220" y="130" width="82" height="22" rx="4" fill="#EC4899" opacity="0.15"/>
+  <text x="261" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#F9A8D4">Gemini API</text>
+
+  <text x="28" y="185" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" fill="#9CA3AF">Source</text>
+</svg>

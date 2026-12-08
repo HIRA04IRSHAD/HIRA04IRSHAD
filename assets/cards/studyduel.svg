@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <filter id="borderGlow">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="438" height="218" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1"/>
+
+  <rect x="0" y="12" width="4" height="196" rx="2" fill="#F97316" filter="url(#borderGlow)" opacity="0.5"/>
+  <rect x="0" y="12" width="4" height="196" rx="2" fill="#F97316"/>
+
+  <text x="28" y="42" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" fill="#FDBA74">StudyDuel</text>
+
+  <text x="28" y="72" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#9CA3AF">Two-player study tracker for GATE and</text>
+  <text x="28" y="90" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#9CA3AF">DSA prep. Daily tasks, streaks, battles,</text>
+  <text x="28" y="108" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#9CA3AF">and live Firebase sync.</text>
+
+  <rect x="28" y="130" width="52" height="22" rx="4" fill="#F97316" opacity="0.15"/>
+  <text x="54" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#FDBA74">React</text>
+
+  <rect x="88" y="130" width="68" height="22" rx="4" fill="#F97316" opacity="0.15"/>
+  <text x="122" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#FDBA74">Firebase</text>
+
+  <rect x="164" y="130" width="88" height="22" rx="4" fill="#F97316" opacity="0.15"/>
+  <text x="208" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#FDBA74">Realtime DB</text>
+
+  <rect x="260" y="130" width="42" height="22" rx="4" fill="#F97316" opacity="0.15"/>
+  <text x="281" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#FDBA74">Vite</text>
+
+  <text x="28" y="185" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" fill="#F97316">▶ Live App</text>
+  <text x="105" y="185" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" fill="#6B7280">·</text>
+  <text x="120" y="185" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" fill="#9CA3AF">Source</text>
+</svg>

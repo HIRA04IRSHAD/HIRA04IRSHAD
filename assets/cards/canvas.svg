@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <filter id="borderGlow">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="438" height="218" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1"/>
+
+  <rect x="0" y="12" width="4" height="196" rx="2" fill="#EAB308" filter="url(#borderGlow)" opacity="0.5"/>
+  <rect x="0" y="12" width="4" height="196" rx="2" fill="#EAB308"/>
+
+  <text x="28" y="42" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" fill="#FDE68A">Drawing Canvas</text>
+
+  <text x="28" y="72" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#9CA3AF">Browser drawing app on the HTML5 Canvas</text>
+  <text x="28" y="90" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#9CA3AF">API. Brush, eraser, shapes with fill</text>
+  <text x="28" y="108" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#9CA3AF">toggle, colour picker and image export.</text>
+
+  <rect x="28" y="130" width="78" height="22" rx="4" fill="#EAB308" opacity="0.15"/>
+  <text x="67" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#FDE68A">JavaScript</text>
+
+  <rect x="114" y="130" width="82" height="22" rx="4" fill="#EAB308" opacity="0.15"/>
+  <text x="155" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#FDE68A">Canvas API</text>
+
+  <rect x="204" y="130" width="42" height="22" rx="4" fill="#EAB308" opacity="0.15"/>
+  <text x="225" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#FDE68A">CSS</text>
+
+  <text x="28" y="185" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" fill="#EAB308">▶ Live Demo</text>
+  <text x="120" y="185" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" fill="#6B7280">·</text>
+  <text x="135" y="185" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" fill="#9CA3AF">Source</text>
+</svg>
