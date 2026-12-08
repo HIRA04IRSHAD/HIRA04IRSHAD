@@ -46,7 +46,7 @@ I like turning messy problems into clean tools people actually use.
 </p>
 <p align="center">
   <a href="https://github.com/HIRA04IRSHAD/student-dropout-marks-prediction-model"><img src="assets/cards/dropout.svg?v=2" width="49%" alt="Dropout Predictor"></a>&nbsp;
-  <a href="https://github.com/HIRA04IRSHAD/solar-forecasting-india"><img src="assets/cards/solar.svg?v=2" width="49%" alt="Solar Forecast India"></a>
+  <a href="https://solar-forecast-738e.onrender.com/"><img src="assets/cards/solar.svg?v=2" width="49%" alt="Solar Forecast India"></a>
 </p>
 
 > Also contributing to the [**Saranda House website**](https://saranda.iitmbs.org) (Next.js + Sanity CMS) as part of the IIT Madras BS WebOps team.
