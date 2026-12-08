@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
+  <defs>
+    <style>
+      @keyframes borderCycle{0%{stroke:#EF4444}25%{stroke:#818CF8}50%{stroke:#34D399}75%{stroke:#FBBF24}100%{stroke:#EF4444}}
+      @keyframes glowPulse{0%,100%{opacity:0}50%{opacity:0.15}}
+      @keyframes statusBlink{0%,80%{opacity:1}90%{opacity:.3}100%{opacity:1}}
+    </style>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#E8ECF4" stroke-width="0.3"/>
+    </pattern>
+    <linearGradient id="pillGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EEF2FF"/><stop offset="100%" stop-color="#FCE7F3"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+
+  <rect width="440" height="220" rx="0" fill="#FAFBFF"/>
+  <rect width="440" height="220" rx="0" fill="url(#grid)"/>
+
+  <rect x="1" y="1" width="438" height="218" rx="0" fill="none" stroke="#EF4444" stroke-width="2" style="animation:borderCycle 8s infinite"/>
+  <rect x="1" y="1" width="438" height="218" rx="0" fill="none" stroke="#EF4444" stroke-width="6" filter="url(#glow)" style="animation:borderCycle 8s infinite;animation-delay:-0.5s" opacity="0.15"/>
+
+  <text x="6" y="14" font-family="'Courier New',monospace" font-size="10" fill="#94A3B8">+</text>
+  <text x="428" y="14" font-family="'Courier New',monospace" font-size="10" fill="#94A3B8" text-anchor="end">+</text>
+  <text x="6" y="216" font-family="'Courier New',monospace" font-size="10" fill="#94A3B8">+</text>
+  <text x="428" y="216" font-family="'Courier New',monospace" font-size="10" fill="#94A3B8" text-anchor="end">+</text>
+
+  <circle cx="410" cy="22" r="4" fill="#10B981" style="animation:statusBlink 2s infinite"/>
+  <text x="400" y="26" font-family="'Courier New',monospace" font-size="8" fill="#94A3B8" text-anchor="end">live</text>
+
+  <text x="28" y="48" font-family="'Courier New',monospace" font-size="20" font-weight="700" fill="#1E293B">AMP-GEN Passport</text>
+
+  <text x="28" y="78" font-family="system-ui,sans-serif" font-size="13" fill="#64748B">BoQ-to-Material Passport extraction with</text>
+  <text x="28" y="96" font-family="system-ui,sans-serif" font-size="13" fill="#64748B">Gemini multimodal vision. Scanned docs to</text>
+  <text x="28" y="114" font-family="system-ui,sans-serif" font-size="13" fill="#64748B">Excel + JSON + distribution charts.</text>
+
+  <rect x="28" y="136" width="62" height="22" rx="11" fill="url(#pillGrad)"/>
+  <text x="59" y="151" text-anchor="middle" font-family="'Courier New',monospace" font-size="11" fill="#4338CA">Python</text>
+
+  <rect x="98" y="136" width="66" height="22" rx="11" fill="url(#pillGrad)"/>
+  <text x="131" y="151" text-anchor="middle" font-family="'Courier New',monospace" font-size="11" fill="#4338CA">Gemini</text>
+
+  <rect x="172" y="136" width="82" height="22" rx="11" fill="url(#pillGrad)"/>
+  <text x="213" y="151" text-anchor="middle" font-family="'Courier New',monospace" font-size="11" fill="#4338CA">Streamlit</text>
+
+  <text x="28" y="192" font-family="'Courier New',monospace" font-size="12" fill="#6366F1">▶ Live Demo</text>
+  <text x="120" y="192" font-family="system-ui,sans-serif" font-size="12" fill="#CBD5E1">·</text>
+  <text x="135" y="192" font-family="'Courier New',monospace" font-size="12" fill="#94A3B8">Source</text>
+</svg>

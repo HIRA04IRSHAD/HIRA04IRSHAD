@@ -44,6 +44,14 @@ I like turning messy problems into clean tools people actually use.
   <a href="https://github.com/HIRA04IRSHAD/vehicle-parking-app"><img src="assets/cards/parking.svg?v=2" width="49%" alt="Galaxy Parking"></a>&nbsp;
   <a href="https://github.com/HIRA04IRSHAD/interactive-canvas-app"><img src="assets/cards/canvas.svg?v=2" width="49%" alt="Drawing Canvas"></a>
 </p>
+<p align="center">
+  <a href="https://github.com/HIRA04IRSHAD/amp-gen-material-passport"><img src="assets/cards/ampgen.svg?v=2" width="49%" alt="AMP-GEN Passport"></a>&nbsp;
+  <a href="https://github.com/HIRA04IRSHAD/nayan"><img src="assets/cards/nayan.svg?v=2" width="49%" alt="Nayan v2"></a>
+</p>
+
+<p align="center">
+  <a href="https://amp-gen-material-passport.streamlit.app/">🔗 AMP-GEN Live Demo</a>
+</p>
 
 > Also contributing to the [**Saranda House website**](https://saranda.iitmbs.org) (Next.js + Sanity CMS) as part of the IIT Madras BS WebOps team.
 
