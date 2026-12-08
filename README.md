@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Hira Irshad — Full-Stack Developer · ML Explorer · Data Science" width="100%">
+  <img src="assets/header.svg?v=2" alt="Hira Irshad — Full-Stack Developer · ML Explorer · Data Science" width="100%">
 </p>
 
 <p align="center">
@@ -33,16 +33,16 @@ I like turning messy problems into clean tools people actually use.
 ## 🛠 Featured work
 
 <p align="center">
-  <a href="https://github.com/HIRA04IRSHAD/ShoppingPro"><img src="assets/cards/shopai.svg" width="49%" alt="ShopAI"></a>&nbsp;
-  <a href="https://github.com/HIRA04IRSHAD/smartsearch-pdf"><img src="assets/cards/smartsearch.svg" width="49%" alt="SmartSearch PDF"></a>
+  <a href="https://github.com/HIRA04IRSHAD/ShoppingPro"><img src="assets/cards/shopai.svg?v=2" width="49%" alt="ShopAI"></a>&nbsp;
+  <a href="https://github.com/HIRA04IRSHAD/smartsearch-pdf"><img src="assets/cards/smartsearch.svg?v=2" width="49%" alt="SmartSearch PDF"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/HIRA04IRSHAD/studyduel"><img src="assets/cards/studyduel.svg" width="49%" alt="StudyDuel"></a>&nbsp;
-  <a href="https://github.com/HIRA04IRSHAD/gate-dsa-tracker"><img src="assets/cards/gate-tracker.svg" width="49%" alt="GATE + DSA Tracker"></a>
+  <a href="https://github.com/HIRA04IRSHAD/studyduel"><img src="assets/cards/studyduel.svg?v=2" width="49%" alt="StudyDuel"></a>&nbsp;
+  <a href="https://github.com/HIRA04IRSHAD/gate-dsa-tracker"><img src="assets/cards/gate-tracker.svg?v=2" width="49%" alt="GATE + DSA Tracker"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/HIRA04IRSHAD/vehicle-parking-app"><img src="assets/cards/parking.svg" width="49%" alt="Galaxy Parking"></a>&nbsp;
-  <a href="https://github.com/HIRA04IRSHAD/interactive-canvas-app"><img src="assets/cards/canvas.svg" width="49%" alt="Drawing Canvas"></a>
+  <a href="https://github.com/HIRA04IRSHAD/vehicle-parking-app"><img src="assets/cards/parking.svg?v=2" width="49%" alt="Galaxy Parking"></a>&nbsp;
+  <a href="https://github.com/HIRA04IRSHAD/interactive-canvas-app"><img src="assets/cards/canvas.svg?v=2" width="49%" alt="Drawing Canvas"></a>
 </p>
 
 > Also contributing to the [**Saranda House website**](https://saranda.iitmbs.org) (Next.js + Sanity CMS) as part of the IIT Madras BS WebOps team.
@@ -101,5 +101,5 @@ I like turning messy problems into clean tools people actually use.
 ---
 
 <p align="center">
-  <img src="assets/footer.svg" alt="" width="100%">
+  <img src="assets/footer.svg?v=2" alt="" width="100%">
 </p>
