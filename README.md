@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,25:EC4899,50:F97316,75:06B6D4,100:10B981&height=200&section=header&text=&fontSize=1" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,25:EC4899,50:F97316,75:06B6D4,100:10B981&height=220&section=header&text=Hira%20Irshad&fontSize=55&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Developer%20%C2%B7%20ML%20Explorer%20%C2%B7%20Data%20Science&descAlignY=55&descSize=16&animation=fadeIn" width="100%">
 
-<a href="https://github.com/HIRA04IRSHAD"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=70&lines=Hey%2C+I'm+Hira+%F0%9F%91%8B" alt="Typing"></a>
+<br>
+
+<a href="https://github.com/HIRA04IRSHAD"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=700&lines=AI%2FML+%26+Full-Stack+Intern+%40+IIT+Roorkee;GATE+CS+2026+Qualified+in+3rd+Year;Selected+for+GCI+World+2026+%E2%80%94+University+of+Tokyo;Dual+Degree%3A+B.Tech+CSE+%2B+BS+Data+Science+(IIT+Madras);Building+full-stack+apps+people+actually+use" alt="Typing SVG"></a>
 
 <br>
 
@@ -11,15 +13,21 @@
 <a href="mailto:irshad04hira@gmail.com"><img src="https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>&nbsp;
 <a href="https://www.kaggle.com/hirairshad"><img src="https://img.shields.io/badge/Kaggle-F97316?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
 
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=HIRA04IRSHAD&style=flat-square&color=8B5CF6&label=Profile+Views" alt="Profile views">
+
 </div>
 
-<br>
+---
+
+## About me
 
 Full-stack developer and data science student who ships AI-powered products. Currently interning at **IIT Roorkee** (Google Centre for Climate Technology), building the **GMAP** platform. Dual degree — B.Tech CSE at MJPRU and BS Data Science at IIT Madras.
 
 I like turning messy problems into clean tools people actually use.
 
-<br>
+---
 
 ## Right now
 
@@ -28,112 +36,26 @@ I like turning messy problems into clean tools people actually use.
 - Exploring RAG pipelines, LLM-based document extraction, and Explainable AI
 - Preparing for placements and wrapping up dual degree coursework
 
-<br>
+---
 
 ## Featured work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-<h3>
-<a href="https://github.com/HIRA04IRSHAD/ShoppingPro">
-<img src="https://img.shields.io/badge/%20-8B5CF6?style=flat-square&logo=&logoColor=white" height="12"> ShopAI
-</a>
-</h3>
+<a href="https://github.com/HIRA04IRSHAD/ShoppingPro"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HIRA04IRSHAD&repo=ShoppingPro&theme=react&border_color=8B5CF6&bg_color=0d1117&title_color=A78BFA&icon_color=8B5CF6&text_color=9CA3AF&description_lines_count=2" width="49%" alt="ShopAI"></a>&nbsp;
+<a href="https://github.com/HIRA04IRSHAD/smartsearch-pdf"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HIRA04IRSHAD&repo=smartsearch-pdf&theme=react&border_color=EC4899&bg_color=0d1117&title_color=F9A8D4&icon_color=EC4899&text_color=9CA3AF&description_lines_count=2" width="49%" alt="SmartSearch PDF"></a>
 
-Natural-language product search that understands *"best gaming laptop under 80k"* and ranks results with a custom deal-score engine. Same Python code runs in Flask and in the browser via Pyodide.
+<a href="https://github.com/HIRA04IRSHAD/studyduel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HIRA04IRSHAD&repo=studyduel&theme=react&border_color=F97316&bg_color=0d1117&title_color=FDBA74&icon_color=F97316&text_color=9CA3AF&description_lines_count=2" width="49%" alt="StudyDuel"></a>&nbsp;
+<a href="https://github.com/HIRA04IRSHAD/gate-dsa-tracker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HIRA04IRSHAD&repo=gate-dsa-tracker&theme=react&border_color=06B6D4&bg_color=0d1117&title_color=67E8F9&icon_color=06B6D4&text_color=9CA3AF&description_lines_count=2" width="49%" alt="GATE DSA Tracker"></a>
 
-<img src="https://img.shields.io/badge/Python-8B5CF6?style=flat-square" alt="Python"> <img src="https://img.shields.io/badge/Flask-8B5CF6?style=flat-square" alt="Flask"> <img src="https://img.shields.io/badge/NLP-8B5CF6?style=flat-square" alt="NLP"> <img src="https://img.shields.io/badge/Pyodide-8B5CF6?style=flat-square" alt="Pyodide">
+<a href="https://github.com/HIRA04IRSHAD/vehicle-parking-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HIRA04IRSHAD&repo=vehicle-parking-app&theme=react&border_color=10B981&bg_color=0d1117&title_color=6EE7B7&icon_color=10B981&text_color=9CA3AF&description_lines_count=2" width="49%" alt="Vehicle Parking App"></a>&nbsp;
+<a href="https://github.com/HIRA04IRSHAD/interactive-canvas-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HIRA04IRSHAD&repo=interactive-canvas-app&theme=react&border_color=EAB308&bg_color=0d1117&title_color=FDE68A&icon_color=EAB308&text_color=9CA3AF&description_lines_count=2" width="49%" alt="Interactive Canvas App"></a>
 
-[![Live](https://img.shields.io/badge/Live_Demo-8B5CF6?style=flat-square&logoColor=white)](https://hira04irshad.github.io/ShoppingPro/) [![Code](https://img.shields.io/badge/Source-24292e?style=flat-square&logo=github)](https://github.com/HIRA04IRSHAD/ShoppingPro)
-
-</td>
-<td width="50%" valign="top">
-
-<h3>
-<a href="https://github.com/HIRA04IRSHAD/smartsearch-pdf">
-<img src="https://img.shields.io/badge/%20-EC4899?style=flat-square&logo=&logoColor=white" height="12"> SmartSearch PDF
-</a>
-</h3>
-
-Search any word in a PDF and see the page, chapter and surrounding context. One-click Gemini explanations tell you what the word means in that specific passage.
-
-<img src="https://img.shields.io/badge/Flask-EC4899?style=flat-square" alt="Flask"> <img src="https://img.shields.io/badge/React-EC4899?style=flat-square" alt="React"> <img src="https://img.shields.io/badge/PyMuPDF-EC4899?style=flat-square" alt="PyMuPDF"> <img src="https://img.shields.io/badge/Gemini_API-EC4899?style=flat-square" alt="Gemini">
-
-[![Code](https://img.shields.io/badge/Source-24292e?style=flat-square&logo=github)](https://github.com/HIRA04IRSHAD/smartsearch-pdf)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>
-<a href="https://github.com/HIRA04IRSHAD/studyduel">
-<img src="https://img.shields.io/badge/%20-F97316?style=flat-square&logo=&logoColor=white" height="12"> StudyDuel
-</a>
-</h3>
-
-Two-player study tracker for GATE and DSA prep. Daily tasks, streaks, head-to-head battles, and a shared resource library — all synced in real time via Firebase.
-
-<img src="https://img.shields.io/badge/React-F97316?style=flat-square" alt="React"> <img src="https://img.shields.io/badge/Firebase-F97316?style=flat-square" alt="Firebase"> <img src="https://img.shields.io/badge/Realtime_DB-F97316?style=flat-square" alt="Realtime DB"> <img src="https://img.shields.io/badge/Vite-F97316?style=flat-square" alt="Vite">
-
-[![Live](https://img.shields.io/badge/Live_App-F97316?style=flat-square&logoColor=white)](https://studyduel-f6702.web.app) [![Code](https://img.shields.io/badge/Source-24292e?style=flat-square&logo=github)](https://github.com/HIRA04IRSHAD/studyduel)
-
-</td>
-<td width="50%" valign="top">
-
-<h3>
-<a href="https://github.com/HIRA04IRSHAD/gate-dsa-tracker">
-<img src="https://img.shields.io/badge/%20-06B6D4?style=flat-square&logo=&logoColor=white" height="12"> GATE + DSA Tracker
-</a>
-</h3>
-
-Offline study dashboard for GATE CS/IT and placements. Streaks, heatmap, day-by-day plan, mock tests, and a 250+ problem DSA sheet — all stored locally.
-
-<img src="https://img.shields.io/badge/JavaScript-06B6D4?style=flat-square" alt="JS"> <img src="https://img.shields.io/badge/HTML-06B6D4?style=flat-square" alt="HTML"> <img src="https://img.shields.io/badge/localStorage-06B6D4?style=flat-square" alt="localStorage">
-
-[![Live](https://img.shields.io/badge/Live_Demo-06B6D4?style=flat-square&logoColor=white)](https://hira04irshad.github.io/gate-dsa-tracker/) [![Code](https://img.shields.io/badge/Source-24292e?style=flat-square&logo=github)](https://github.com/HIRA04IRSHAD/gate-dsa-tracker)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>
-<a href="https://github.com/HIRA04IRSHAD/vehicle-parking-app">
-<img src="https://img.shields.io/badge/%20-10B981?style=flat-square&logo=&logoColor=white" height="12"> Galaxy Parking
-</a>
-</h3>
-
-Parking lot management with admin and user roles, hourly billing and revenue charts. IIT Madras MAD-1 project with CSRF protection and role-based access.
-
-<img src="https://img.shields.io/badge/Flask-10B981?style=flat-square" alt="Flask"> <img src="https://img.shields.io/badge/SQLAlchemy-10B981?style=flat-square" alt="SQLAlchemy"> <img src="https://img.shields.io/badge/Matplotlib-10B981?style=flat-square" alt="Matplotlib">
-
-[![Code](https://img.shields.io/badge/Source-24292e?style=flat-square&logo=github)](https://github.com/HIRA04IRSHAD/vehicle-parking-app)
-
-</td>
-<td width="50%" valign="top">
-
-<h3>
-<a href="https://github.com/HIRA04IRSHAD/interactive-canvas-app">
-<img src="https://img.shields.io/badge/%20-EAB308?style=flat-square&logo=&logoColor=white" height="12"> Drawing Canvas
-</a>
-</h3>
-
-Browser drawing app on the HTML5 Canvas API. Brush, eraser, shapes with fill toggle, colour picker and image export.
-
-<img src="https://img.shields.io/badge/JavaScript-EAB308?style=flat-square" alt="JS"> <img src="https://img.shields.io/badge/Canvas_API-EAB308?style=flat-square" alt="Canvas"> <img src="https://img.shields.io/badge/CSS-EAB308?style=flat-square" alt="CSS">
-
-[![Live](https://img.shields.io/badge/Live_Demo-EAB308?style=flat-square&logoColor=white)](https://hira04irshad.github.io/interactive-canvas-app/) [![Code](https://img.shields.io/badge/Source-24292e?style=flat-square&logo=github)](https://github.com/HIRA04IRSHAD/interactive-canvas-app)
-
-</td>
-</tr>
-</table>
+</div>
 
 > Also contributing to the [**Saranda House website**](https://saranda.iitmbs.org) (Next.js + Sanity CMS) as part of the IIT Madras BS WebOps team.
 
-<br>
+---
 
 ## Highlights
 
@@ -159,7 +81,7 @@ Browser drawing app on the HTML5 Canvas API. Brush, eraser, shapes with fill tog
 
 </details>
 
-<br>
+---
 
 ## Tech I work with
 
@@ -186,7 +108,7 @@ Browser drawing app on the HTML5 Canvas API. Brush, eraser, shapes with fill tog
 
 </div>
 
-<br>
+---
 
 ## Certifications
 
@@ -201,18 +123,18 @@ Browser drawing app on the HTML5 Canvas API. Brush, eraser, shapes with fill tog
 
 </div>
 
-<br>
+---
 
 ## GitHub
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=HIRA04IRSHAD&show_icons=true&hide_border=true&count_private=true&hide_rank=true&bg_color=00000000&title_color=A78BFA&icon_color=EC4899&text_color=9CA3AF" alt="GitHub stats" height="170">
-<img src="https://streak-stats.demolab.com?user=HIRA04IRSHAD&hide_border=true&background=00000000&ring=A78BFA&fire=EC4899&currStreakLabel=A78BFA&sideLabels=9CA3AF&currStreakNum=C4B5FD&sideNums=C4B5FD&dates=6B7280" alt="GitHub streak" height="170">
+<img src="https://github-readme-stats.vercel.app/api?username=HIRA04IRSHAD&show_icons=true&hide_border=true&count_private=true&hide_rank=true&bg_color=0d1117&title_color=A78BFA&icon_color=EC4899&text_color=9CA3AF&border_color=30363d" alt="GitHub stats" height="170">
+<img src="https://streak-stats.demolab.com?user=HIRA04IRSHAD&hide_border=true&background=0D1117&ring=A78BFA&fire=EC4899&currStreakLabel=A78BFA&sideLabels=9CA3AF&currStreakNum=C4B5FD&sideNums=C4B5FD&dates=6B7280" alt="GitHub streak" height="170">
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HIRA04IRSHAD&hide_border=true&bg_color=00000000&color=A78BFA&line=EC4899&point=F97316&area=true&area_color=8B5CF620" alt="Contribution graph" width="95%">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=HIRA04IRSHAD&hide_border=true&bg_color=0d1117&color=A78BFA&line=EC4899&point=F97316&area=true&area_color=8B5CF620" alt="Contribution graph" width="95%">
 
 <br>
 
@@ -228,8 +150,6 @@ Browser drawing app on the HTML5 Canvas API. Brush, eraser, shapes with fill tog
 
 </div>
 
-<br>
-
 ---
 
 <div align="center">
@@ -239,10 +159,6 @@ Browser drawing app on the HTML5 Canvas API. Brush, eraser, shapes with fill tog
 <a href="https://www.kaggle.com/hirairshad"><img src="https://img.shields.io/badge/Kaggle-F97316?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"></a>&nbsp;&nbsp;
 <a href="https://leetcode.com/u/Hira04Irshad/"><img src="https://img.shields.io/badge/LeetCode-10B981?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"></a>&nbsp;&nbsp;
 <a href="https://www.cloudskillsboost.google/public_profiles/09350e7e-4666-4af5-a27a-7d4703da04a7"><img src="https://img.shields.io/badge/Google_Cloud-EAB308?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud"></a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=HIRA04IRSHAD&style=flat-square&color=8B5CF6&label=Views" alt="Profile views">
 
 <br><br>
 
