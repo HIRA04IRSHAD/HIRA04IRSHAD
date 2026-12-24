@@ -75,6 +75,7 @@ I like turning messy problems into clean tools people actually use.
 - **Data Science & Analytics** — HP LIFE
 - **TCS iON Career Edge** — Certified Young Professional
 - **Java Bootcamp** — LetsUpgrade + NSDC + GDG MAD
+- **Google Cloud Skills Boost** — Arcade Program (Silver League)
 
 </details>
 
@@ -100,9 +101,9 @@ I like turning messy problems into clean tools people actually use.
 <br>
 
 - **India-AI Impact Workshop** — NIELIT, MeitY, Govt. of India (Dec 2025)
-- **OSINT & Digital Footprint Workshop** — InnovXus, Saranda House, IIT Madras BS (Aug 2025)
+- **Tracing the Invisible: OSINT & Digital Footprint** — Saranda House, IIT Madras BS × InnovXus (Aug 2025)
 - **Smart Science AI-Powered Innovation Workshop** — MJPRU (Dec 2025)
-- **AI & Innovation Sprints** — Rajshree Institute of Management & Technology / IIC (Jan 2026)
+- **AI & Innovation Sprints** — RIMT, in association with Institution of Engineers (India) & IIC (Jan 2026)
 
 </details>
 
