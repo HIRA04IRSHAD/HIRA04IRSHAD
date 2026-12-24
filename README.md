@@ -59,19 +59,50 @@ I like turning messy problems into clean tools people actually use.
 - **GCI World 2026** — Selected for data science programme, Matsuo-Iwasawa Lab, University of Tokyo
 - **WiDS Mentor** — Upskill Workshop: Building Intelligent Agents with Agentic A.I., MJPRU (Dec 2026)
 - **AI/ML & Full-Stack Intern** — IIT Roorkee, Google Centre for Climate Technology
+- **Google Gemini Certified Student** — University Level (Google for Education)
 - **Google Cloud** — Silver League
 - **Dual Degree** — B.Tech CSE (MJPRU) + BS Data Science (IIT Madras)
 
 <details>
-<summary>&nbsp;&nbsp;More achievements</summary>
+<summary>&nbsp;&nbsp;Certifications & courses</summary>
+<br>
+
+- **Develop Computer Vision Solutions in Azure** — Microsoft Learn
+- **Explore AI Basics and Generative AI** — Microsoft Learn
+- **Learn More on AI Concepts** — Microsoft Learn
+- **Write Effective Prompts (Applied Skill)** — Microsoft Learn
+- **Work Smarter with Microsoft 365 Copilot Chat** — Microsoft Learn
+- **Data Science & Analytics** — HP LIFE
+- **TCS iON Career Edge** — Certified Young Professional
+- **Java Bootcamp** — LetsUpgrade + NSDC + GDG MAD
+
+</details>
+
+<details>
+<summary>&nbsp;&nbsp;Competitions & achievements</summary>
 <br>
 
 - **Kaggle Notebook** — "Build an Agent Workshop" (109 copies, 33 upvotes)
+- **Kaggle** — Python Coder, Community Competitor
 - **Certificate of Excellence** — Sundarbans House, IITM BS, for the Ubuntu Mastery Quiz
 - **Certificate of Appreciation** — IIT Madras BS, for WebOps contributions to Saranda House
+- **QuizOff 2026** — India's Biggest AI Quiz (CampusCrew / Unstop)
 - **Women Who Master Hackathon** — Logitech x Aspire For Her
-- **Bytequest 1.0** — National level coding competition
+- **Bytequest 1.0** — National level coding competition (Buildon IND)
 - **TATA Crucible Campus Quiz** — Regional round
+- **Ideathon 2.0** — Rohilkhand Incubation Foundation (RIF)
+- **Inter School Programming Contest** — Bareilly Sahodaya Schools Complex
+
+</details>
+
+<details>
+<summary>&nbsp;&nbsp;Workshops</summary>
+<br>
+
+- **India-AI Impact Workshop** — NIELIT, MeitY, Govt. of India (Dec 2025)
+- **OSINT & Digital Footprint Workshop** — InnovXus, Saranda House, IIT Madras BS (Aug 2025)
+- **Smart Science AI-Powered Innovation Workshop** — MJPRU (Dec 2025)
+- **AI & Innovation Sprints** — Rajshree Institute of Management & Technology / IIC (Jan 2026)
 
 </details>
 
