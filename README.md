@@ -57,6 +57,7 @@ I like turning messy problems into clean tools people actually use.
 
 - **GATE CS/IT 2026** — Qualified in third year of B.Tech
 - **GCI World 2026** — Selected for data science programme, Matsuo-Iwasawa Lab, University of Tokyo
+- **WiDS Mentor** — Upskill Workshop: Building Intelligent Agents with Agentic A.I., MJPRU (Dec 2026)
 - **AI/ML & Full-Stack Intern** — IIT Roorkee, Google Centre for Climate Technology
 - **Google Cloud** — Silver League
 - **Dual Degree** — B.Tech CSE (MJPRU) + BS Data Science (IIT Madras)
@@ -65,6 +66,7 @@ I like turning messy problems into clean tools people actually use.
 <summary>&nbsp;&nbsp;More achievements</summary>
 <br>
 
+- **Kaggle Notebook** — "Build an Agent Workshop" (109 copies, 33 upvotes)
 - **Certificate of Excellence** — Sundarbans House, IITM BS, for the Ubuntu Mastery Quiz
 - **Certificate of Appreciation** — IIT Madras BS, for WebOps contributions to Saranda House
 - **Women Who Master Hackathon** — Logitech x Aspire For Her
