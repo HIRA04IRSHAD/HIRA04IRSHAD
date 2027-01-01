@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="t">
+<title id="t">Badges: GATE CS/IT 2026 qualified, GCI World 2026 University of Tokyo, WiDS mentor, Google Gemini certified student, Google Cloud Silver League, Kaggle Python Coder, IIT Roorkee AI/ML intern, IIT Madras BS WebOps.</title>
+<defs>
+<style>.s{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif}.m{font-family:ui-monospace, 'SF Mono', SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace}</style>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#FFFFFF" fill-opacity=".07"/></pattern>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000000" flood-opacity=".5"/></filter>
+<linearGradient id="s0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDE68A"/><stop offset="1" stop-color="#F97316"/></linearGradient><linearGradient id="s1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366F1"/><stop offset="1" stop-color="#38BDF8"/></linearGradient><linearGradient id="s2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EC4899"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient><linearGradient id="s3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1D4ED8"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient><linearGradient id="s4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0EA5E9"/><stop offset="1" stop-color="#10B981"/></linearGradient><linearGradient id="s5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#0369A1"/></linearGradient><linearGradient id="s6" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10B981"/><stop offset="1" stop-color="#0F766E"/></linearGradient><linearGradient id="s7" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F43F5E"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+</defs>
+<rect width="1000" height="250" rx="16" fill="#0D1117"/>
+<rect width="1000" height="250" rx="16" fill="url(#dots)"/>
+<rect x=".5" y=".5" width="999" height="249" rx="15.5" fill="none" stroke="#FFFFFF" stroke-opacity=".08"/>
+<g transform="translate(70 116) rotate(-7)"><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.00s" repeatCount="indefinite"/>
+<g filter="url(#shadow)" fill="url(#s0)" stroke="#F8FAFC" stroke-width="6" stroke-linejoin="round"><path d="M0-56 48.5-28v56L0 56-48.5 28v-56Z"/></g>
+<g transform="scale(.84)" fill="none" stroke="#1F2937" stroke-opacity=".35" stroke-width="1.5"><path d="M0-56 48.5-28v56L0 56-48.5 28v-56Z"/></g>
+
+<text y="-18" class="m" font-size="9" font-weight="800" letter-spacing="0.7" fill="#1F2937" text-anchor="middle">GATE · 2026</text>
+<text y="8" class="s" font-size="22" font-weight="900" fill="#1F2937" text-anchor="middle">CS·IT</text>
+<text y="26" class="m" font-size="8.5" font-weight="800" letter-spacing="1.1" fill="#1F2937" fill-opacity=".9" text-anchor="middle">QUALIFIED</text>
+</g></g><g transform="translate(193 136) rotate(5)"><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.35s" repeatCount="indefinite"/>
+<g filter="url(#shadow)" fill="url(#s1)" stroke="#F8FAFC" stroke-width="6" stroke-linejoin="round"><circle r="52"/></g>
+<g transform="scale(.84)" fill="none" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.5"><circle r="52"/></g>
+
+<text y="-18" class="m" font-size="9" font-weight="800" letter-spacing="1.2" fill="#FFFFFF" text-anchor="middle">GCI WORLD</text>
+<text y="8" class="s" font-size="26" font-weight="900" fill="#FFFFFF" text-anchor="middle">2026</text>
+<text y="26" class="m" font-size="8.5" font-weight="800" letter-spacing="1.1" fill="#FFFFFF" fill-opacity=".9" text-anchor="middle">U-TOKYO</text>
+</g></g><g transform="translate(316 116) rotate(-4)"><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.70s" repeatCount="indefinite"/>
+<g filter="url(#shadow)" fill="url(#s2)" stroke="#F8FAFC" stroke-width="6" stroke-linejoin="round"><rect x="-48" y="-48" width="96" height="96" rx="22"/></g>
+<g transform="scale(.84)" fill="none" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.5"><rect x="-48" y="-48" width="96" height="96" rx="22"/></g>
+
+<text y="-18" class="m" font-size="9" font-weight="800" letter-spacing="1.2" fill="#FFFFFF" text-anchor="middle">WiDS</text>
+<text y="8" class="s" font-size="16.5" font-weight="900" fill="#FFFFFF" text-anchor="middle">MENTOR</text>
+<text y="26" class="m" font-size="8.5" font-weight="800" letter-spacing="1.1" fill="#FFFFFF" fill-opacity=".9" text-anchor="middle">AGENTIC AI</text>
+</g></g><g transform="translate(439 136) rotate(7)"><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="5.05s" repeatCount="indefinite"/>
+<g filter="url(#shadow)" fill="url(#s3)" stroke="#F8FAFC" stroke-width="6" stroke-linejoin="round"><circle r="52"/></g>
+<g transform="scale(.84)" fill="none" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.5"><circle r="52"/></g>
+<path d="M0-38c1.6 7 4 9.4 11 11-7 1.6-9.4 4-11 11-1.6-7-4-9.4-11-11 7-1.6 9.4-4 11-11Z" fill="#FFFFFF"/>
+<text y="-14" class="m" font-size="9" font-weight="800" letter-spacing="1.2" fill="#FFFFFF" text-anchor="middle"></text>
+<text y="14" class="s" font-size="18" font-weight="900" fill="#FFFFFF" text-anchor="middle">GEMINI</text>
+<text y="30" class="m" font-size="8.5" font-weight="800" letter-spacing="1.1" fill="#FFFFFF" fill-opacity=".9" text-anchor="middle">CERTIFIED</text>
+</g></g><g transform="translate(561 116) rotate(-6)"><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="5.40s" repeatCount="indefinite"/>
+<g filter="url(#shadow)" fill="url(#s4)" stroke="#F8FAFC" stroke-width="6" stroke-linejoin="round"><path d="M0-56 47-38V4c0 27-20 43-47 53C-27 47-47 31-47 4v-42Z"/></g>
+<g transform="scale(.84)" fill="none" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.5"><path d="M0-56 47-38V4c0 27-20 43-47 53C-27 47-47 31-47 4v-42Z"/></g>
+
+<text y="-18" class="m" font-size="9" font-weight="800" letter-spacing="0.7" fill="#FFFFFF" text-anchor="middle">GOOGLE CLOUD</text>
+<text y="6" class="s" font-size="19" font-weight="900" fill="#FFFFFF" text-anchor="middle">SILVER</text>
+<text y="26" class="m" font-size="8.5" font-weight="800" letter-spacing="1.1" fill="#FFFFFF" fill-opacity=".9" text-anchor="middle">LEAGUE</text>
+</g></g><g transform="translate(684 136) rotate(4)"><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="5.75s" repeatCount="indefinite"/>
+<g filter="url(#shadow)" fill="url(#s5)" stroke="#F8FAFC" stroke-width="6" stroke-linejoin="round"><path d="M0-56 48.5-28v56L0 56-48.5 28v-56Z"/></g>
+<g transform="scale(.84)" fill="none" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.5"><path d="M0-56 48.5-28v56L0 56-48.5 28v-56Z"/></g>
+
+<text y="-18" class="m" font-size="9" font-weight="800" letter-spacing="1.2" fill="#FFFFFF" text-anchor="middle">KAGGLE</text>
+<text y="8" class="s" font-size="17.5" font-weight="900" fill="#FFFFFF" text-anchor="middle">PYTHON</text>
+<text y="26" class="m" font-size="8.5" font-weight="800" letter-spacing="1.1" fill="#FFFFFF" fill-opacity=".9" text-anchor="middle">CODER</text>
+</g></g><g transform="translate(807 116) rotate(-7)"><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="6.10s" repeatCount="indefinite"/>
+<g filter="url(#shadow)" fill="url(#s6)" stroke="#F8FAFC" stroke-width="6" stroke-linejoin="round"><rect x="-48" y="-48" width="96" height="96" rx="22"/></g>
+<g transform="scale(.84)" fill="none" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.5"><rect x="-48" y="-48" width="96" height="96" rx="22"/></g>
+
+<text y="-18" class="m" font-size="9" font-weight="800" letter-spacing="0.7" fill="#FFFFFF" text-anchor="middle">IIT ROORKEE</text>
+<text y="8" class="s" font-size="19" font-weight="900" fill="#FFFFFF" text-anchor="middle">INTERN</text>
+<text y="26" class="m" font-size="8.5" font-weight="800" letter-spacing="1.1" fill="#FFFFFF" fill-opacity=".9" text-anchor="middle">AI/ML · WEB</text>
+</g></g><g transform="translate(930 136) rotate(6)"><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="6.45s" repeatCount="indefinite"/>
+<g filter="url(#shadow)" fill="url(#s7)" stroke="#F8FAFC" stroke-width="6" stroke-linejoin="round"><circle r="52"/></g>
+<g transform="scale(.84)" fill="none" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.5"><circle r="52"/></g>
+
+<text y="-18" class="m" font-size="9" font-weight="800" letter-spacing="1.2" fill="#FFFFFF" text-anchor="middle">IITM BS</text>
+<text y="8" class="s" font-size="19" font-weight="900" fill="#FFFFFF" text-anchor="middle">WEBOPS</text>
+<text y="26" class="m" font-size="8.5" font-weight="800" letter-spacing="1.1" fill="#FFFFFF" fill-opacity=".9" text-anchor="middle">SARANDA</text>
+</g></g>
+</svg>

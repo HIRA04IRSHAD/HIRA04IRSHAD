@@ -1,0 +1,3 @@
+# Local helpers: screenshot sources for --thumbs and README preview pages
+.shots-src/
+.preview-*.html

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img"><title>Portfolio</title>
+  <g fill="none" stroke="#EC4899" stroke-width="2" stroke-linecap="round">
+    <circle cx="12" cy="12" r="10"/>
+    <ellipse cx="12" cy="12" rx="4.2" ry="10"/>
+    <path d="M2.6 8.6h18.8M2.6 15.4h18.8"/>
+  </g>
+</svg>

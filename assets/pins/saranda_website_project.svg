@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="124" viewBox="0 0 400 124" role="img" aria-labelledby="t">
+<title id="t">saranda-webad/saranda_website_project: Official Saranda House Website Repository - maintained by WebOps team of Saranda House</title>
+<defs><style>.s{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif}.m{font-family:ui-monospace, 'SF Mono', SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace}</style></defs>
+<rect width="400" height="124" rx="8" fill="#161B22"/>
+<rect x=".5" y=".5" width="399" height="123" rx="7.5" fill="none" stroke="#FFFFFF" stroke-opacity=".06"/>
+<g transform="translate(18 18)" color="#8B949E"><path d="M3.5 1.5h9v10h-9a1.5 1.5 0 0 0-1.5 1.5V3a1.5 1.5 0 0 1 1.5-1.5Z M2 13a1.5 1.5 0 0 0 1.5 1.5h9v-3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></g>
+<text x="42" y="31" class="s" font-size="15" font-weight="600" fill="#F472B6">saranda-webad/saranda_website_project</text>
+<text x="20" y="58" class="s" font-size="12.5" fill="#C9D1D9">Official Saranda House Website Repository - maintained by</text><text x="20" y="76" class="s" font-size="12.5" fill="#C9D1D9">WebOps team of Saranda House</text>
+<circle cx="26" cy="102" r="6" fill="#F1E05A"/><text x="37" y="106.5" class="s" font-size="12" fill="#C9D1D9">JavaScript</text><g transform="translate(123 94)" color="#FBBF24"><path d="M8 1.2 10 5.4l4.6.6-3.3 3.2.8 4.6L8 11.6 3.9 13.8l.8-4.6L1.4 6l4.6-.6Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></g><text x="144" y="106.5" class="s" font-size="12" fill="#C9D1D9">1</text><g transform="translate(169 94)" color="#FBBF24"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="4" cy="3" r="1.7"/><circle cx="12" cy="3" r="1.7"/><circle cx="8" cy="13" r="1.7"/><path d="M4 4.7v.8c0 1.4.8 2.2 2.2 2.2h3.6c1.4 0 2.2-.8 2.2-2.2v-.8M8 7.7v3.6"/></g></g><text x="190" y="106.5" class="s" font-size="12" fill="#C9D1D9">8</text>
+</svg>
